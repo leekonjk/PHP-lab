@@ -1,0 +1,94 @@
+================================================================================
+                    WEB TECHNOLOGIES LAB ASSIGNMENT
+                      CARS MANAGEMENT SYSTEM
+                         December 19, 2025
+================================================================================
+
+ASSIGNMENT REQUIREMENTS:
+========================
+1. Laravel Setup - Working Laravel installation
+2. Database Table "Cars" with: id, car_name, car_category
+3. Form to dynamically submit data using Submit button
+4. Fetch and display data by category using AJAX
+
+================================================================================
+TASKS COMPLETED:
+================================================================================
+
+1. DATABASE MIGRATION
+   File: database/migrations/2025_12_17_201446_create_cars_table.php
+   
+   ✓ Created cars table with:
+     - id (auto-increment primary key)
+     - car_name (string)
+     - car_category (string)
+     - timestamps
+   
+   ✓ Ran migration: php artisan migrate
+
+2. ELOQUENT MODEL
+   File: app/Models/Car.php
+   
+   ✓ Created Car model with fillable fields (car_name, car_category)
+
+3. CONTROLLER
+   File: app/Http/Controllers/CarController.php
+   
+   ✓ Created CarController with three methods:
+     - index() - Shows the form page
+     - store() - Saves car to database (AJAX POST)
+     - getByCategory() - Fetches cars by category (AJAX GET)
+
+4. ROUTES
+   File: routes/web.php
+   
+   ✓ Added three routes:
+     - GET /cars - Display form page
+     - POST /cars - Submit car data
+     - GET /cars/category - Get cars by category
+
+5. BLADE VIEW
+   File: resources/views/cars/index.blade.php
+   
+   ✓ Created form with car_name and car_category fields
+   ✓ Added Submit button for form
+   ✓ Added search section to filter by category
+   ✓ Implemented AJAX using Fetch API:
+     - Form submits without page reload
+     - Search displays results without page reload
+   ✓ Added CSS styling for professional look
+   ✓ Added success/error message display
+
+================================================================================
+HOW TO TEST:
+================================================================================
+
+1. Start Laravel server: php artisan serve
+2. Open browser: http://127.0.0.1:8000/cars
+3. Add cars using the form (no page reload)
+4. Search cars by category (results appear dynamically)
+
+================================================================================
+FILES CREATED/MODIFIED:
+================================================================================
+
+✓ database/migrations/2025_12_17_201446_create_cars_table.php
+✓ app/Models/Car.php
+✓ app/Http/Controllers/CarController.php
+✓ routes/web.php
+✓ resources/views/cars/index.blade.php
+
+================================================================================
+TECHNOLOGIES USED:
+================================================================================
+
+- Laravel 11
+- PHP 8.2
+- MySQL
+- AJAX (Fetch API)
+- HTML5/CSS3
+- JavaScript
+
+================================================================================
+END OF DOCUMENTATION
+================================================================================
